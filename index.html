@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世杯预言家 — 隐私政策</title>
+    <style>
+        :root {
+            --primary: #2E86DE;
+            --bg: #F2F2F7;
+            --card: #FFFFFF;
+            --text: #1C1C1E;
+            --secondary: #636366;
+            --border: #E5E5EA;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --card: #1C1C1E;
+                --text: #FFFFFF;
+                --secondary: #EBEBF5;
+                --border: #38383A;
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            padding: 24px 16px 64px;
+            max-width: 720px;
+            margin: 0 auto;
+            -webkit-font-smoothing: antialiased;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 32px 0 24px;
+        }
+        .app-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #2E86DE, #FFD700);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+        h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; }
+        .subtitle { color: var(--secondary); font-size: 15px; margin-top: 4px; }
+        .updated { color: var(--secondary); font-size: 13px; margin-top: 4px; }
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        .card h2 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        .card p, .card li {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--secondary);
+        }
+        .card ul { padding-left: 18px; }
+        .card ul li { margin-bottom: 6px; }
+        .highlight-box {
+            background: rgba(46, 134, 222, 0.08);
+            border-left: 3px solid var(--primary);
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-bottom: 16px;
+        }
+        .highlight-box p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text);
+            font-weight: 500;
+        }
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            background: var(--bg);
+            border-radius: 20px;
+            font-size: 14px;
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .contact-link:hover { opacity: 0.7; }
+        .contact-link .emoji { font-size: 16px; }
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: var(--secondary);
+            padding-top: 24px;
+        }
+        a { color: var(--primary); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="app-icon">🏆</div>
+    <div>
+        <h1>世杯预言家</h1>
+        <p class="subtitle">隐私政策 / Privacy Policy</p>
+        <p class="updated">最后更新：2026年6月9日</p>
+    </div>
+</header>
+
+<div class="highlight-box">
+    <p>简而言之：世杯预言家不收集任何个人信息，所有数据仅存储在您的设备本地，我们永远不会向第三方分享您的数据。</p>
+</div>
+
+<div class="card">
+    <h2>📦 数据收集</h2>
+    <p>世杯预言家 <strong>不收集任何个人数据</strong>。具体包括：</p>
+    <ul>
+        <li>不收集您的姓名、邮箱或任何身份信息</li>
+        <li>不收集设备标识符或 IP 地址</li>
+        <li>不追踪您的使用行为或位置信息</li>
+        <li>不使用任何第三方分析 SDK</li>
+        <li>不要求登录账号</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>💾 数据存储</h2>
+    <p>您在 App 中创建的所有预测记录、用户名、头像和设置：</p>
+    <ul>
+        <li>仅存储在您设备的本地存储（UserDefaults）中</li>
+        <li>不上传至任何服务器</li>
+        <li>不进行 iCloud 同步</li>
+        <li>卸载 App 后数据将被完全删除</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>⚽ 比赛数据来源</h2>
+    <p>本应用使用公开的 2026 世界杯比赛数据，数据来源：</p>
+    <ul>
+        <li>GitHub Pages：<a href="https://pangtongya.github.io/wc26picks-data/matches.json">pangtongya.github.io/wc26picks-data</a></li>
+        <li>该请求仅获取比赛赛程和结果，不包含您的个人数据</li>
+        <li>数据每天自动更新，确保准确性</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>🔔 通知权限</h2>
+    <p>如果您启用了比赛提醒功能，App 将请求通知权限。您可以随时在"设置 → 通知"中关闭。通知仅在本地触发，不涉及远程服务器。</p>
+</div>
+
+<div class="card">
+    <h2>👶 儿童隐私</h2>
+    <p>世杯预言家不针对 13 岁以下儿童，也不有意收集此年龄段用户的任何信息。</p>
+</div>
+
+<div class="card">
+    <h2>🔄 政策变更</h2>
+    <p>如果本政策发生重大变更，我们将通过 App 内通知或 App Store 更新说明告知您。继续使用 App 视为您接受更新后的政策。</p>
+</div>
+
+<div class="card">
+    <h2>📬 联系我们</h2>
+    <p>如有任何隐私相关问题或产品反馈，请通过以下方式联系：</p>
+    <ul>
+        <li>邮件：<a href="mailto:pongtom@qq.com">pongtom@qq.com</a></li>
+        <li>开发者：庞通</li>
+    </ul>
+    <div class="contact-links">
+        <a class="contact-link" href="#">
+            <span class="emoji">📺</span>
+            <span>视频号：庞通</span>
+        </a>
+    </div>
+</div>
+
+<footer>
+    <p>世杯预言家 &copy; 2026 庞通 &middot; 保留所有权利</p>
+    <p style="margin-top: 8px;">
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准最终用户许可协议 (EULA)</a>
+    </p>
+</footer>
+
+</body>
+</html>
